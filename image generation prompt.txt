@@ -1,0 +1,61 @@
+Here are 50 concise text prompt examples for OpenAI DALL·E-style image generation, categorized for variety. Each follows best practices: subject → details → style/lighting → composition.
+
+## Photorealistic Scenes (1-10)
+1. Photorealistic misty forest at dawn, ancient oak trees with dew-covered leaves, soft golden sunlight piercing canopy, wide-angle lens, 8k.
+2. Close-up of a red fox hunting in snowy alpine meadow, sharp fur details, crisp blue shadows, dramatic side lighting, hyper-realistic.
+3. Bustling Tokyo street market at night, steam rising from ramen stalls, neon reflections on wet pavement, handheld camera vibe, high detail.
+4. Serene Icelandic hot spring with steam rising, geothermal pools amid black lava rocks, aurora borealis overhead, volumetric fog, cinematic.
+5. Desert caravan at sunset, camels silhouetted against orange dunes, wind-swept sand patterns, long shadows, epic landscape format.
+6. Urban rooftop garden in rain, potted herbs glistening, city skyline blurred in background, moody overcast light, macro focus.
+7. Frozen Arctic iceberg calving into ocean, turquoise ice chunks splashing, dramatic waves, cold blue tones, aerial drone shot.
+8. Vineyard rows in autumn Tuscany, golden leaves on vines, rolling hills with stone farmhouse, warm afternoon glow, panoramic.
+9. Hawaiian lava flow meeting sea at dusk, glowing molten rock, steam plumes, starry sky emerging, high dynamic range.
+10. Abandoned industrial pier at twilight, rusted cranes over choppy water, seagulls perched, foggy horizon, desaturated palette.
+
+## Fantasy & Sci-Fi (11-20)
+11. Cyberpunk hacker in neon-lit alley, holographic screens floating around, trench coat with glowing circuits, rain-slicked ground, 16:9.
+12. Elven archer drawing bow in enchanted glade, bioluminescent flowers, ancient runes on arrows, ethereal moonlight, detailed textures.
+13. Steampunk airship soaring over Victorian city, brass gears and propellers, smog-filled clouds, sunset backlighting, wide vista.
+14. Space marine battling alien swarm on derelict spaceship, plasma rifle firing, sparks and debris, dynamic motion blur, heroic pose.
+15. Dragon perched on mountain peak during thunderstorm, scales reflecting lightning, massive wings spread, fiery breath, epic scale.
+16. Underwater merfolk city with glowing coral spires, schools of fish weaving through arches, shafts of sunlight from surface, vibrant colors.
+17. Time-traveling inventor in Victorian lab, brass portal device humming, swirling temporal vortex, sparks and steam, dramatic chiaroscuro.
+18. Post-apocalyptic wanderer on rusted motorcycle across barren wasteland, mutant creatures in distance, hazy orange sky, gritty realism.
+19. Fairy tale cottage in mushroom forest, oversized toadstools as roof tiles, fireflies illuminating windows, whimsical soft focus.
+20. Galactic federation council chamber, diverse alien diplomats at holographic table, starry nebula window view, sleek futuristic design.
+
+## Product Mockups & Ads (21-30)
+21. Minimalist smartwatch on marble surface, sapphire glass reflecting studio light, leather band options nearby, clean white background.
+22. Coffee shop menu board mockup, chalkboard style with latte art icons, handwritten fonts, warm cafe ambiance, square format.
+23. Luxury perfume bottle on velvet cushion, gold cap and crystal facets catching light, rose petals scattered, elegant close-up.
+24. Fitness tracker app screenshot on phone, heart rate graph during run, sweat-damp wrist wearing band, motivational overlay text.
+25. Electric scooter parked in urban park, matte black finish with LED accents, autumn leaves around, lifestyle photography style.
+26. Handcrafted leather wallet open to reveal cash slot, embossed monogram, wooden workbench background, high-end product shot.
+27. Wireless earbuds charging case beside smartphone, seamless glass lid, ambient purple lighting, tech gadget flat lay.
+28. Gourmet chocolate bar wrapper design, molten chocolate drip effect, gold foil accents, rustic wooden table, appetizing macro.
+29. Yoga mat unrolled in sunlit studio, branded logo subtle on edge, water bottle and towel beside, serene wellness vibe.
+30. Sneaker collection on conveyor belt, high-tops in neon colors, factory lighting with motion blur, streetwear campaign style.
+
+## Abstract & Artistic (31-40)
+31. Geometric tessellation of interlocking hexagons, iridescent metallic gradients shifting from teal to magenta, infinite zoom illusion.
+32. Watercolor galaxy nebula, swirling purples and blues blending seamlessly, star clusters as paint splatters, dreamy ethereal flow.
+33. Ink brushstroke mountain landscape, minimalist black ink on rice paper, single red sun accent, traditional Japanese sumi-e style.
+34. Fractal mandala in fiery oranges and golds, symmetrical infinite patterns, glowing core, hypnotic symmetry, high contrast.
+35. Surreal melting clocks draped over desert cacti, Salvador Dalí homage, distorted perspectives, hot sun-warped horizons.
+36. Kinetic sand waves crashing in slow motion, fine grains suspended mid-air, soft studio lighting, zen minimalism.
+37. Pop art portrait of robot face, bold halftone dots in primary colors, comic book speech bubble "Upgrade?", retro vibe.
+38. Biomorphic organic forms in pastel corals, fluid shapes intertwining like coral reef, soft bokeh background, contemporary digital art.
+39. Glitch art corrupted photograph of city skyline, pixel distortions and scan lines in cyan/magenta, vaporwave aesthetic.
+40. Origami crane flock migrating through aurora sky, paper folds crisp, northern lights draping wings, delicate paper craft style.
+
+## Technical & Infographics (41-50)
+41. Exploded diagram of electric vehicle battery pack, labeled components color-coded, cross-section view, blueprint engineering style.
+42. DNA helix unwinding with gene editing scissors, CRISPR Cas9 visualization, molecular glow effects, scientific illustration.
+43. Solar system planets orbiting sun, accurate relative sizes and distances, trailing orbital paths, educational space diagram.
+44. Machine learning neural network flowchart, nodes lighting up during inference, data flow arrows, dark mode tech viz.
+45. Human brain cross-section highlighting memory centers, colorful neural pathways active, MRI scan aesthetic with labels.
+46. Blockchain transaction flow infographic, blocks linking with cryptographic hashes, security icons, modern flat design.
+47. Climate change graph overlay on melting glacier photo, rising temp line chart, before/after split panel, urgent red accents.
+48. Quantum computer qubit entanglement diagram, superposition states illustrated as spinning spheres, sci-fi lab glow.
+49. App wireframe mockup for fitness tracker dashboard, iPhone screen frame, swipe gesture annotations, UI/UX prototype style.
+50. Periodic table reimagined as 3D crystal lattice, elements as glowing orbs sized by atomic radius, interactive hologram effect.

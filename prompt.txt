@@ -1,0 +1,93 @@
+You are a senior AI engineer and Python developer.
+
+Objective
+Create a production-ready Google Colab notebook that uses the OpenAI API to generate images with DALL·E 3 from text prompts, with robust parameter control, safety checks, and downloadable outputs.
+
+Hard Requirements
+- Use the current OpenAI Python SDK (no deprecated API usage).
+- Must run end-to-end in Google Colab (Python 3) with minimal user edits.
+- Securely handle the OpenAI API key (never hardcode it).
+- Use DALL·E 3 explicitly for image generation.
+- Save generated images to disk and provide download links.
+
+Notebook Must Include
+
+1) Overview (Markdown)
+- Explain what DALL·E 3 does, what the notebook generates, and what files are produced.
+- Provide a short “prompting tips” section (subject + style + lighting + composition + constraints).
+
+2) Setup (Colab)
+- Install minimal dependencies only (openai, pillow, requests).
+- Import packages and set notebook constants.
+
+3) Authentication (Secure)
+- Read OPENAI_API_KEY from environment variable.
+- If missing, request it securely (getpass) and set os.environ.
+- Validate the key before calling the API.
+
+4) User Inputs (Prompt Studio)
+Provide a single “Prompt Studio” cell where the user can set:
+- prompt_text (required; multi-line supported)
+- style_preset (optional, e.g., “photorealistic”, “cinematic”, “3D render”, “flat vector”, “pixel art”)
+- negative_prompt (optional; if the API doesn’t support a native negative prompt for DALL·E 3, convert it into explicit constraints in the final prompt)
+- size (choose valid DALL·E 3 sizes; default a sensible one)
+- quality (e.g., standard vs hd if supported)
+- n_images (default 1; enforce max allowed)
+- seed (optional; if not supported, explain and omit)
+- output_dir (default: ./outputs)
+- filename_prefix (default: dalle3)
+
+5) Prompt Builder
+Implement a function that creates the final prompt sent to DALL·E 3:
+- Combine prompt_text + style_preset + constraints
+- If negative_prompt is provided, translate it into “Avoid:” constraints (without claiming it is a true negative prompt parameter)
+- Add a short “composition” helper line (optional) like: subject, background, lighting, camera angle
+- Show the final composed prompt before generation.
+
+6) Image Generation (DALL·E 3)
+- Call the OpenAI Images API using DALL·E 3 with the chosen parameters.
+- Request the output in a format that can be saved reliably (URL or base64, whichever the SDK supports cleanly).
+- Download/save each image locally as PNG (or the returned format).
+- Display each image inline in the notebook.
+
+7) Outputs & Downloads
+- Save each image as:
+  outputs/{filename_prefix}_{timestamp}_{index}.png
+- Create a metadata JSON alongside each image:
+  - prompt_text, composed_prompt, size, quality, n, created_at, model, filename
+- Provide:
+  - a zipped archive of all outputs
+  - direct download links
+
+8) Robustness & Error Handling
+- Validate prompt is not empty.
+- Validate parameter values (size/quality/n).
+- Catch and print friendly errors for:
+  - auth issues
+  - rate limits
+  - invalid request parameters
+- Add basic retry logic for transient errors.
+
+9) Safety & Policy Guardrails
+- Include a lightweight pre-check that warns the user if the prompt likely violates policy (do not implement heavy moderation; just a warning).
+- Provide examples of safe prompts and how to rephrase unsafe requests.
+- If the API rejects a prompt, display the rejection and suggest compliant alternatives.
+
+10) Code Quality
+- Clean, commented code with docstrings and type hints.
+Required functions:
+- get_api_key()
+- build_prompt()
+- validate_inputs()
+- generate_images_dalle3()
+- save_image_and_metadata()
+- zip_outputs()
+
+Deliverable Format
+Return the full Colab notebook content:
+- Markdown section headers
+- Python code cells
+- Clear step-by-step flow
+- Final “Run All Checklist”
+
+Now generate the complete, ready-to-run Colab notebook.
